@@ -34,7 +34,7 @@ export const products: Product[] = [
     id: 3,
     name: "NPK 19-19-19 50GM AGROHIT CP",
     category: "CP",
-    image: "/products/cp/npk-19-19-19.png",
+    image: "/products/cp/NPK-19-19-19.png",
     price: 120,
     description: "AGROHIT NPK (19-19-19). Horticulture grade imported from canada. 50 gm sachet for nurseries, ornamentals, and smaller farmers..",
     uses: ["Check the label or packet for NPK 19-19-19 50GM AGROHIT CP details", "Confirm the recommended application method", "Observe all stated precautions and dosage instructions"],
